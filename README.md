@@ -26,6 +26,9 @@ File mode (how the grader runs it): when `MAKEFUN_INPUT_DIR` (default
 `/input`) holds `*.in` files, each is solved and its answer written to
 `MAKEFUN_OUTPUT_DIR/<name>.out` (default `/output`). With no input
 files, the graph is read from stdin and the answer written to stdout.
+Per the kit rules each test holds at most 50,000 vertices and 100,000
+edges, weights run 0 to 2^62-1, and the answer (which can pass 2^63)
+is written in full.
 
 ## How it is fast
 
